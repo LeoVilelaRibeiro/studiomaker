@@ -38,9 +38,33 @@ Sistema de gerenciamento interno para produtoras de conteúdo (vídeo e foto par
 | **Criativo** | Tarefas atribuídas, uploads, equipamentos |
 | **Cliente** | Portal externo — aprovações, calendário e métricas do próprio projeto |
 
+## Biblioteca de componentes (Atomic Design)
+
+Os componentes UI já estão criados em `src/components/`, seguindo o design system StudioMaker (dark-first, tokens em `src/lib/tokens.ts`).
+
+```
+src/
+├── lib/
+│   ├── tokens.ts          # design tokens (cores, status, plataformas)
+│   └── utils.ts           # cn() helper (clsx + tailwind-merge)
+└── components/
+    ├── atoms/             # Button, Badge, Avatar, Input, Text, ProgressBar
+    ├── molecules/         # FormField, KpiCard, NavItem, Toast, SearchBar,
+    │                      # MediaCard, KanbanCard, ActivityItem, StatusPipeline
+    ├── organisms/         # Sidebar, Topbar, KanbanBoard, ProjectPipeline,
+    │                      # VideoApprovalPlayer, EditorialCalendar, FinancialChart
+    └── templates/         # AppLayout (interno), PortalLayout (cliente)
+```
+
+Todos os diretórios têm barrel `index.ts`. Importe de qualquer nível:
+
+```ts
+import { Button, KpiCard, Sidebar, AppLayout } from '@/components'
+```
+
 ## Desenvolvimento
 
-> O app ainda não foi inicializado. Após o bootstrap com `create-next-app`:
+> O app Next.js ainda não foi inicializado. Após o bootstrap com `create-next-app`:
 
 ```bash
 npm run dev           # servidor de desenvolvimento
