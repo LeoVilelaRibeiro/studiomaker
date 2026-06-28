@@ -108,49 +108,49 @@
 
 | REQ-ID | Epic (PRD) | User Story | Phase |
 |--------|-----------|------------|-------|
-| AUTH-01 | EP-01 | US-001 | TBD |
-| AUTH-02 | EP-01 | US-002 | TBD |
-| AUTH-03 | EP-01 | US-003 | TBD |
-| AUTH-04 | EP-01 | US-004 | TBD |
-| CRM-01 | EP-02 | US-005 | TBD |
-| CRM-02 | EP-02 | US-006 | TBD |
-| CRM-03 | EP-02 | US-007 | TBD |
-| CRM-04 | EP-02 | US-008 | TBD |
-| CRM-05 | EP-02 | US-009 | TBD |
-| CONTR-01 | EP-03 | US-010 | TBD |
-| CONTR-02 | EP-03 | US-011 | TBD |
-| CONTR-03 | EP-03 | US-012 | TBD |
-| CONTR-04 | EP-03 | US-013 | TBD |
-| CONTR-05 | EP-03 | US-014 | TBD |
-| PROJ-01 | EP-04 | US-015 | TBD |
-| PROJ-02 | EP-04 | US-016 | TBD |
-| PROJ-03 | EP-04 | US-017 | TBD |
-| PROJ-04 | EP-04 | US-018 | TBD |
-| PROJ-05 | EP-04 | US-019 | TBD |
-| PROJ-06 | EP-04 | US-020 | TBD |
-| PROJ-07 | EP-04 | US-021 | TBD |
-| PROD-01 | EP-05 | US-022 | TBD |
-| PROD-02 | EP-05 | US-023 | TBD |
-| PROD-03 | EP-05 | US-024 | TBD |
-| PROD-04 | EP-05 | US-025 | TBD |
-| PROD-05 | EP-05 | US-026 | TBD |
-| APROV-01 | EP-06 | US-027 | TBD |
-| APROV-02 | EP-06 | US-028 | TBD |
-| APROV-03 | EP-06 | US-029 | TBD |
-| APROV-04 | EP-06 | US-030 | TBD |
-| APROV-05 | EP-06 | US-031 | TBD |
-| APROV-06 | EP-06 | US-032 | TBD |
-| ENT-01 | EP-07 | US-033 | TBD |
-| ENT-02 | EP-07 | US-034 | TBD |
-| ENT-03 | EP-07 | US-035 | TBD |
-| ENT-04 | EP-07 | US-036 | TBD |
-| FIN-01 | EP-08 | US-037 | TBD |
-| FIN-02 | EP-08 | US-038 | TBD |
-| FIN-03 | EP-08 | US-039 | TBD |
-| FIN-04 | EP-08 | US-040 | TBD |
-| FIN-05 | EP-08 | US-041 | TBD |
-| FIN-06 | EP-08 | US-042 | TBD |
-| MET-01 | EP-09 | US-043 | TBD |
-| MET-02 | EP-09 | US-044 | TBD |
-| MET-03 | EP-09 | US-045 | TBD |
-| MET-04 | EP-09 | US-046 | TBD |
+| AUTH-01 | EP-01 | US-001 | Phase 1 |
+| AUTH-02 | EP-01 | US-002 | Phase 1 |
+| AUTH-03 | EP-01 | US-003 | Phase 1 |
+| AUTH-04 | EP-01 | US-004 | Phase 1 |
+| CRM-01 | EP-02 | US-005 | Phase 2 |
+| CRM-02 | EP-02 | US-006 | Phase 2 |
+| CRM-03 | EP-02 | US-007 | Phase 2 |
+| CRM-04 | EP-02 | US-008 | Phase 2 |
+| CRM-05 | EP-02 | US-009 | Phase 2 |
+| CONTR-01 | EP-03 | US-010 | Phase 5 |
+| CONTR-02 | EP-03 | US-011 | Phase 5 |
+| CONTR-03 | EP-03 | US-012 | Phase 5 |
+| CONTR-04 | EP-03 | US-013 | Phase 5 |
+| CONTR-05 | EP-03 | US-014 | Phase 5 |
+| PROJ-01 | EP-04 | US-015 | Phase 3 |
+| PROJ-02 | EP-04 | US-016 | Phase 3 |
+| PROJ-03 | EP-04 | US-017 | Phase 3 |
+| PROJ-04 | EP-04 | US-018 | Phase 3 |
+| PROJ-05 | EP-04 | US-019 | Phase 3 |
+| PROJ-06 | EP-04 | US-020 | Phase 3 |
+| PROJ-07 | EP-04 | US-021 | Phase 3 |
+| PROD-01 | EP-05 | US-022 | Phase 3 |
+| PROD-02 | EP-05 | US-023 | Phase 3 |
+| PROD-03 | EP-05 | US-024 | Phase 3 |
+| PROD-04 | EP-05 | US-025 | Phase 3 |
+| PROD-05 | EP-05 | US-026 | Phase 3 |
+| APROV-01 | EP-06 | US-027 | Phase 4 |
+| APROV-02 | EP-06 | US-028 | Phase 4 |
+| APROV-03 | EP-06 | US-029 | Phase 4 |
+| APROV-04 | EP-06 | US-030 | Phase 4 |
+| APROV-05 | EP-06 | US-031 | Phase 4 |
+| APROV-06 | EP-06 | US-032 | Phase 4 |
+| ENT-01 | EP-07 | US-033 | Phase 5 |
+| ENT-02 | EP-07 | US-034 | Phase 5 |
+| ENT-03 | EP-07 | US-035 | Phase 5 |
+| ENT-04 | EP-07 | US-036 | Phase 5 |
+| FIN-01 | EP-08 | US-037 | Phase 6 |
+| FIN-02 | EP-08 | US-038 | Phase 6 |
+| FIN-03 | EP-08 | US-039 | Phase 6 |
+| FIN-04 | EP-08 | US-040 | Phase 6 |
+| FIN-05 | EP-08 | US-041 | Phase 6 |
+| FIN-06 | EP-08 | US-042 | Phase 6 |
+| MET-01 | EP-09 | US-043 | Phase 7 |
+| MET-02 | EP-09 | US-044 | Phase 7 |
+| MET-03 | EP-09 | US-045 | Phase 7 |
+| MET-04 | EP-09 | US-046 | Phase 7 |
