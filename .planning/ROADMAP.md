@@ -32,7 +32,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. A Cliente can accept an emailed 72h invite, set a first-access password, and land in a portal restricted to their own data
   3. Any user can reset a forgotten password via an emailed link that expires in 1h and receives a confirmation email after the change
   4. Gestor can deactivate a collaborator so they can no longer log in while their history is preserved, and reactivate them later
-**Plans**: TBD
+**Plans**: 4 plans
+- [ ] 01-01-PLAN.md — Walking Skeleton: bootstrap Next.js 15 + Supabase, auth migration (RLS + hook), login -> role redirect (AUTH-01)
+- [ ] 01-02-PLAN.md — Team invite slice + /configuracoes/usuarios user management table (AUTH-01)
+- [ ] 01-03-PLAN.md — Client 72h invite, 3-step first access, /portal/login + portal landing (AUTH-02)
+- [ ] 01-04-PLAN.md — Password reset (1h link + confirmation) and deactivation/reactivation (AUTH-03, AUTH-04)
 
 ### Phase 2: Core Shell & CRM
 **Goal:** The internal team can navigate a working app shell and fully manage the client roster that all projects depend on
@@ -124,7 +128,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Auth & Foundation | 0/TBD | Not started | - |
+| 1. Auth & Foundation | 0/4 | Not started | - |
 | 2. Core Shell & CRM | 0/TBD | Not started | - |
 | 3. Projects, Kanban & Production | 0/TBD | Not started | - |
 | 4. Client Portal & Approvals | 0/TBD | Not started | - |
