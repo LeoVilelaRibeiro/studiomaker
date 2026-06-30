@@ -1,0 +1,20 @@
+-- StudioMaker — Local Development Seed
+-- This seed creates a gestor test user for local e2e testing.
+-- Run automatically by `npx supabase db reset` if enabled in config.toml.
+--
+-- NOTE: auth.users rows must be created via Supabase Auth API (not raw SQL inserts)
+-- because they require password hashing and email normalization.
+--
+-- To create the gestor test user for local development:
+--
+--   1. After `npx supabase start`, open Supabase Studio at http://localhost:54323
+--   2. Go to Authentication → Users → Invite user
+--   3. OR use the supabase CLI:
+--        npx supabase auth sign-up --email gestor@studiomaker.local --password Gestor123!
+--   4. Then insert their role:
+--        INSERT INTO public.user_roles (user_id, role)
+--        SELECT id, 'gestor'::public.app_role FROM auth.users
+--        WHERE email = 'gestor@studiomaker.local';
+--
+-- Alternatively, use the helper function in tests/helpers/supabase.ts:
+--   const user = await createTestUser('gestor@studiomaker.local', 'Gestor123!', 'gestor')
